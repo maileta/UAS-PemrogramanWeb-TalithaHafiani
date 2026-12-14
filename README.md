@@ -1,4 +1,4 @@
-#UAS Pemrograman Web 2 - Sistem Manajemen Laundry
+#UAS Pemrograman Web 2 TALITHA HAFIANI 701250005 - Sistem Manajemen Laundry
 
 Aplikasi web sederhana menggunakan PHP OOP dan Bootstrap.
 
